@@ -1,7 +1,3 @@
-# cross-lingual-similarity-en-fa
-A small project exploring English–Persian sentence similarity using multilingual embeddings
-
-
 # Cross-lingual Sentence Similarity (English–Persian)
 
 This project explores semantic similarity between English and Persian (Farsi) sentences using multilingual sentence embeddings. The goal is to examine how well pretrained multilingual language models capture meaning across languages, even when one of them is low-resource.
