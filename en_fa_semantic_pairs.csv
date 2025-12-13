@@ -1,0 +1,31 @@
+﻿english_sentence,persian_sentence,label
+The patient received medical treatment.,بیمار درمان پزشکی دریافت کرد.,1
+The weather is very cold today.,هوا امروز بسیار سرد است.,1
+The train arrived late at night.,قطار دیر وقت به مقصد رسید.,1
+The child is learning to read.,کودک در حال یادگیری خواندن است.,1
+The meeting was cancelled.,جلسه لغو شد.,1
+She is studying computer science.,او در حال تحصیل در رشته علوم کامپیوتر است.,1
+The company released a new product.,شرکت محصول جدیدی عرضه کرد.,1
+He works as a software engineer.,او به عنوان مهندس نرم‌افزار کار می‌کند.,1
+The doctor examined the patient.,پزشک بیمار را معاینه کرد.,1
+The book was published last year.,این کتاب سال گذشته منتشر شد.,1
+Women deserve equal rights.,زنان شایسته حقوق برابر هستند.,1
+Discrimination against minorities is unacceptable.,تبعیض علیه اقلیت‌ها غیرقابل قبول است.,1
+Hate speech causes real harm.,سخنان نفرت‌انگیز آسیب واقعی ایجاد می‌کند.,1
+Everyone should feel safe in society.,همه باید در جامعه احساس امنیت کنند.,1
+Violence against women is a serious problem.,خشونت علیه زنان یک مشکل جدی است.,1
+People should be respected regardless of gender.,افراد بدون توجه به جنسیت باید محترم شمرده شوند.,1
+Freedom of expression has limits.,آزادی بیان دارای محدودیت‌هایی است.,1
+Harassment should not be tolerated.,آزار و اذیت نباید تحمل شود.,1
+Equal access to healthcare is important.,دسترسی برابر به خدمات درمانی مهم است.,1
+Mental health is part of overall health.,سلامت روان بخشی از سلامت کلی است.,1
+Women deserve equal rights.,زنان نباید در سیاست شرکت کنند.,0
+The doctor treated the patient.,بیمار از بیمارستان فرار کرد.,0
+The company made a profit.,شرکت اعلام ورشکستگی کرد.,0
+The weather is very hot today.,امروز هوا بسیار سرد است.,0
+Freedom of speech is important.,بیان نظر باید ممنوع شود.,0
+The student passed the exam.,دانشجو در امتحان مردود شد.,0
+Healthcare should be accessible to everyone.,خدمات درمانی فقط برای افراد خاص است.,0
+Violence solves nothing.,خشونت بهترین راه حل است.,0
+The meeting was successful.,جلسه کاملاً ناموفق بود.,0
+People should be treated fairly.,برخی افراد سزاوار احترام نیستند.,0
