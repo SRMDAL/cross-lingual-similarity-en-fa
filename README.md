@@ -45,7 +45,7 @@ The error analysis also provided examples of cases where a high cosine similarit
 ## Repository Contents
 
 - `sentence_similarity_analysis.ipynb` — Updated notebook containing the experiments, threshold comparison and error analysis.
-- `Semantic_Similarity_EN_FA (2).ipynb` — Earlier version of the notebook, retained to show the initial exploration.
+- `Semantic_Similarity_EN_FA.ipynb` — Earlier version of the notebook, retained to show the initial exploration.
 - `en_fa_semantic_pairs.csv` — Manually curated English–Persian sentence pairs.
 - `README.md` — Project description and information about the methodology.
   
